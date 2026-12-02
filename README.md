@@ -1,8 +1,8 @@
 # The Most Honest Warning Label for Humans
 
-[![make.fun](https://make.fun/badge/competition/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)](https://make.fun/c/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
-[![make.fun entry](https://make.fun/badge/entry/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)](https://make.fun/c/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
-[![make.fun bounty $2.50](https://make.fun/badge/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)](https://make.fun/c/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
+[![make.fun · u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6](https://make.fun/badge/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6.svg)](https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
+[![rank](https://make.fun/badge/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6/mift2609/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6/rank.svg)](https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
+[![reward](https://make.fun/badge/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6/mift2609/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6/reward.svg)](https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
 
 An entry for the [u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6](https://make.fun/c/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6) bounty on make.fun: a single warning-label line for humans, written the way a real product warning is written — plain, blunt, and impossible to argue with.
 
